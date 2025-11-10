@@ -1,0 +1,20 @@
+.d-flex {
+    gap: 10px;
+
+}
+
+.circle-resume, .circle-projects, .circle-contact {
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 5px 10px;
+    width: 100px;
+    height: 100px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle-resume { background-color: rgb(255, 196, 0);}
+.circle-projects { background-color: rgb(253, 49, 49);}
+.circle-contact { background-color: rgb(5, 190, 211);}
