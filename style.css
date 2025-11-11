@@ -18,3 +18,14 @@
 .circle-resume { background-color: rgb(255, 196, 0);}
 .circle-projects { background-color: rgb(253, 49, 49);}
 .circle-contact { background-color: rgb(5, 190, 211);}
+
+
+.skill-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 15px solid black;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+}
